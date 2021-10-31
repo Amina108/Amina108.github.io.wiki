@@ -41,7 +41,7 @@
 
 ### 1.4 Задача
 
-#### 1.4.1 [ репозиторий]()
+#### 1.4.1 [ репозиторий](https://github.com/Amina108/Amina108.github.io/wiki)
 
 #### 1.4.2 [ landing page](https://www.x5.ru/ru/Documents/ExpressScan/index.html)
 
